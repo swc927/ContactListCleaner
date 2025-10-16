@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Cleaner by SWC</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>Contact Cleaner by SWC</h1>
+      <p class="tagline">Paste. Clean. Export. Easy for event teams and marketers.</p>
+    </header>
+
+    <section class="controls card">
+      <div class="grid two">
+        <label class="field">
+          <span class="label">Choose country</span>
+          <select id="country">
+            <!-- Common markets first -->
+            <option value="SG|65|8,8|Singapore">Singapore +65</option>
+            <option value="MY|60|9,10|Malaysia">Malaysia +60</option>
+            <option value="ID|62|9,10,11,12|Indonesia">Indonesia +62</option>
+            <option value="PH|63|10|Philippines">Philippines +63</option>
+            <option value="TH|66|9,10|Thailand">Thailand +66</option>
+            <option value="VN|84|9,10,11|Vietnam">Vietnam +84</option>
+            <option value="IN|91|10|India">India +91</option>
+            <option value="CN|86|11|China">China +86</option>
+            <option value="AU|61|9|Australia">Australia +61</option>
+            <option value="GB|44|10,11|United Kingdom">United Kingdom +44</option>
+            <option value="US|1|10|United States">United States +1</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="label">Output mode</span>
+          <select id="outputMode">
+            <option value="national">Without country code</option>
+            <option value="international">With country code</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid three toggles">
+        <label class="toggle">
+          <input type="checkbox" id="removeSpaces" checked/>
+          <span>Remove spaces</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="removeEmpty" checked/>
+          <span>Remove empty rows</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="removeDuplicates" checked/>
+          <span>Remove duplicates</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="io card">
+      <div class="grid two">
+        <div class="pane">
+          <div class="pane-title">Paste contacts here</div>
+          <textarea id="input" placeholder="One contact per line. Names optional. We will try to detect phone numbers like 8888 8888 or +65 8888 8888."></textarea>
+          <div class="hint">Tip: You can paste raw exports from spreadsheets or forms.</div>
+        </div>
+        <div class="pane">
+          <div class="pane-title">Cleaned output</div>
+          <textarea id="output" readonly placeholder="Your cleaned contacts will appear here, one per line."></textarea>
+          <div class="stats"><span id="count">0</span> contacts</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="cleanBtn" class="btn primary">Clean contacts</button>
+        <button id="copyBtn" class="btn">Copy</button>
+        <button id="downloadCsvBtn" class="btn">Download CSV</button>
+        <button id="downloadXlsBtn" class="btn">Download Excel</button>
+        <button id="resetBtn" class="btn subtle">Reset</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Built for real world workflows. No data leaves your browser.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
