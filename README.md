@@ -14,3 +14,7 @@ Export to CSV or Excel. Everything runs in the browser.
 - Excel download uses an HTML table in an XLS container that opens in Excel and other spreadsheets.
 - CSV is standard and safe for large imports.
 - No data leaves your browser.
+
+## Tool update
+
+Export cleaned contacts as a plain text list for reuse.
